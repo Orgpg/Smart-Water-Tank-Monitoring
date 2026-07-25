@@ -1,0 +1,164 @@
+{
+    "version": 1,
+    "author": "Wai Phyo Aung",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "wokwi-arduino-uno",
+            "id": "uno",
+            "top": 29.4,
+            "left": 18.6,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-hc-sr04",
+            "id": "ultra",
+            "top": -161.7,
+            "left": -13.7,
+            "attrs": {
+                "distance": "86"
+            }
+        },
+        {
+            "type": "wokwi-pir-motion-sensor",
+            "id": "pir",
+            "top": -120.8,
+            "left": 290.22,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-servo",
+            "id": "servo",
+            "top": -30.8,
+            "left": 393.6,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-buzzer",
+            "id": "bz1",
+            "top": -141.6,
+            "left": 174.6,
+            "attrs": {
+                "volume": "0.1"
+            }
+        }
+    ],
+    "connections": [
+        [
+            "ultra:VCC",
+            "uno:5V",
+            "red",
+            [
+                "v9.6",
+                "h-76.8",
+                "v316.8",
+                "h201.6"
+            ]
+        ],
+        [
+            "ultra:TRIG",
+            "uno:9",
+            "green",
+            [
+                "v48",
+                "h-0.4"
+            ]
+        ],
+        [
+            "ultra:ECHO",
+            "uno:10",
+            "blue",
+            [
+                "v86.4",
+                "h85.6"
+            ]
+        ],
+        [
+            "ultra:GND",
+            "uno:GND.1",
+            "black",
+            [
+                "v19.2",
+                "h46.8"
+            ]
+        ],
+        [
+            "pir:VCC",
+            "uno:5V",
+            "red",
+            [
+                "v278.4",
+                "h-144",
+                "v-28.7"
+            ]
+        ],
+        [
+            "pir:OUT",
+            "uno:2",
+            "green",
+            [
+                "v28.8",
+                "h-67.34"
+            ]
+        ],
+        [
+            "pir:GND",
+            "uno:GND.2",
+            "black",
+            [
+                "v297.6",
+                "h-134.66"
+            ]
+        ],
+        [
+            "servo:V+",
+            "uno:5V",
+            "red",
+            [
+                "h-28.8",
+                "v249.7",
+                "h-192"
+            ]
+        ],
+        [
+            "servo:GND",
+            "uno:GND.1",
+            "black",
+            [
+                "h0",
+                "v-182.4",
+                "h-134.4",
+                "v134.4",
+                "h-124.8"
+            ]
+        ],
+        [
+            "servo:PWM",
+            "uno:5",
+            "orange",
+            [
+                "h-19.2",
+                "v-57.4",
+                "h-144"
+            ]
+        ],
+        [
+            "bz1:2",
+            "uno:6",
+            "red",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "bz1:1",
+            "uno:GND.1",
+            "black",
+            [
+                "v0",
+                "h-76.8"
+            ]
+        ]
+    ],
+    "dependencies": {}
+}
